@@ -1,0 +1,455 @@
+{
+  "lastVerified": "2026-12-28",
+  "platforms": [
+    {
+      "slug": "etsy",
+      "name": "Etsy",
+      "category": "Marketplace",
+      "tagline": "Handmade, vintage & digital goods marketplace",
+      "platformPct": 6.5,
+      "paymentPct": 3,
+      "fixedFee": 0.45,
+      "listingFee": 0.2,
+      "paymentFixed": 0.25,
+      "intlExtraPct": 2.5,
+      "fxMarkupPct": 2.5,
+      "feeSummary": "6.5% transaction + 3% + $0.25 payment + $0.20 listing",
+      "hiddenFeeNote": "Etsy charges its 6.5% transaction fee on the total order value including shipping charged to the buyer. If an order comes through Offsite Ads, an additional 12%–15% fee applies.",
+      "bestFor": "Handmade crafts, printables, custom gifts, and vintage sellers",
+      "officialUrl": "https://www.etsy.com/legal/fees/",
+      "faqs": [
+        {
+          "q": "Does Etsy charge fees on shipping?",
+          "a": "Yes. Etsy applies its 6.5% transaction fee and payment processing percentage to both the item price and the shipping amount paid by the buyer."
+        },
+        {
+          "q": "When does the $0.20 Etsy listing fee apply?",
+          "a": "Each listing costs $0.20 USD to publish and automatically renews for $0.20 whenever an item sells or after 4 months."
+        },
+        {
+          "q": "How do I avoid losing margin to Etsy Offsite Ads?",
+          "a": "Shops under $10,000 in annual revenue can opt out of Offsite Ads. Larger shops should price in a 2%–3% blended buffer across all items."
+        }
+      ],
+      "color": "#F1641E"
+    },
+    {
+      "slug": "shopify",
+      "name": "Shopify (Basic)",
+      "category": "Storefront",
+      "tagline": "Independent direct-to-consumer online store",
+      "platformPct": 0,
+      "paymentPct": 2.9,
+      "fixedFee": 0.3,
+      "listingFee": 0,
+      "paymentFixed": 0.3,
+      "intlExtraPct": 1,
+      "fxMarkupPct": 1.5,
+      "feeSummary": "2.9% + $0.30 with Shopify Payments (0% transaction fee)",
+      "hiddenFeeNote": "Using a third-party payment gateway instead of Shopify Payments adds an extra 2.0% transaction fee on the Basic plan, plus your monthly plan subscription ($39/mo standard).",
+      "bestFor": "DTC brands building repeat customers and owning their traffic",
+      "officialUrl": "https://www.shopify.com/pricing",
+      "faqs": [
+        {
+          "q": "Does Shopify take a percentage of every sale?",
+          "a": "If you use Shopify Payments, there is 0% platform transaction fee—you only pay card processing (2.9% + $0.30 on Basic)."
+        },
+        {
+          "q": "When is Shopify cheaper than Etsy or Amazon?",
+          "a": "Because Shopify has no 6.5%–15% marketplace referral fee, it typically becomes more profitable once you sell more than 15–20 orders per month from your own audience."
+        },
+        {
+          "q": "What about international credit cards on Shopify?",
+          "a": "International cards and currency conversions typically add 1%–1.5% in processing and FX fees depending on your store country."
+        }
+      ],
+      "color": "#008060"
+    },
+    {
+      "slug": "amazon-fba",
+      "name": "Amazon FBA",
+      "category": "Marketplace",
+      "tagline": "Largest global marketplace with Prime fulfillment",
+      "platformPct": 15,
+      "paymentPct": 0,
+      "fixedFee": 3.22,
+      "listingFee": 0,
+      "paymentFixed": 0,
+      "intlExtraPct": 0,
+      "fxMarkupPct": 2,
+      "feeSummary": "15% referral fee + ~$3.22 avg. small-standard FBA fulfillment",
+      "hiddenFeeNote": "FBA fulfillment fees scale with weight and dimensions, and Q4 peak storage surcharges apply from October through December. Category referral fees range from 8% (electronics) to 17% (apparel).",
+      "bestFor": "High-volume private label, wholesale, and Prime-eligible physical products",
+      "officialUrl": "https://sell.amazon.com/pricing",
+      "faqs": [
+        {
+          "q": "What is the standard Amazon referral fee?",
+          "a": "Most categories charge a 15% referral fee on the total sales price (minimum $0.30 per item). Consumer electronics is typically 8%."
+        },
+        {
+          "q": "Does Amazon charge a separate payment processing fee?",
+          "a": "No. Payment processing is bundled into the referral fee, though FBA sellers pay pick-and-pack fulfillment and monthly warehouse storage fees."
+        },
+        {
+          "q": "How should I factor Amazon PPC ads into my margin?",
+          "a": "Use the Ad Spend field in our calculator. Many FBA sellers target a TACoS (Total Advertising Cost of Sale) of 10%–15% to stay profitable."
+        }
+      ],
+      "color": "#FF9900"
+    },
+    {
+      "slug": "ebay",
+      "name": "eBay",
+      "category": "Marketplace",
+      "tagline": "Global resale, collectibles, electronics & parts marketplace",
+      "platformPct": 13.6,
+      "paymentPct": 0,
+      "fixedFee": 0.4,
+      "listingFee": 0,
+      "paymentFixed": 0.4,
+      "intlExtraPct": 1.65,
+      "fxMarkupPct": 3,
+      "feeSummary": "13.6% final value fee + $0.40 per order (most categories)",
+      "hiddenFeeNote": "eBay calculates its final value fee on the total amount the buyer pays, including shipping and sales tax. Promoted Listings add an optional extra ad rate.",
+      "bestFor": "Resellers, refurbished electronics, auto parts, sneakers, and collectibles",
+      "officialUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "faqs": [
+        {
+          "q": "Does eBay charge final value fees on sales tax?",
+          "a": "Yes. eBay's final value percentage is calculated on the item price, shipping charge, and any buyer sales tax collected."
+        },
+        {
+          "q": "How many free listings do eBay sellers get?",
+          "a": "Most sellers receive up to 250 zero-insertion-fee listings per month before a $0.35 insertion fee applies."
+        },
+        {
+          "q": "Is there a separate PayPal fee on eBay?",
+          "a": "No. eBay Managed Payments handles checkout directly, so the 13.6% + $0.40 fee includes payment processing."
+        }
+      ],
+      "color": "#E53238"
+    },
+    {
+      "slug": "tiktok-shop",
+      "name": "TikTok Shop",
+      "category": "Marketplace",
+      "tagline": "Social commerce & live shopping marketplace",
+      "platformPct": 6,
+      "paymentPct": 0,
+      "fixedFee": 0,
+      "listingFee": 0,
+      "paymentFixed": 0,
+      "intlExtraPct": 0,
+      "fxMarkupPct": 1.5,
+      "feeSummary": "6% standard referral fee (payment processing included)",
+      "hiddenFeeNote": "While TikTok Shop's 6% base referral fee is lower than Amazon and eBay, most sellers also budget 10%–20% for creator affiliate commissions to drive viral volume.",
+      "bestFor": "Viral consumer products, beauty, accessories, and creator-led brands",
+      "officialUrl": "https://seller-us.tiktok.com/",
+      "faqs": [
+        {
+          "q": "Why is TikTok Shop cheaper than Amazon on base fees?",
+          "a": "TikTok Shop charges a 6% referral fee for most categories compared to Amazon's 15%, making it attractive for lower-priced impulse items."
+        },
+        {
+          "q": "How do I include creator affiliate commissions?",
+          "a": "Enter your creator commission percentage (e.g., 10% or 15%) in the Ad / Affiliate Spend input to see your true net margin."
+        },
+        {
+          "q": "Does TikTok Shop charge a listing fee?",
+          "a": "No. Listing products on TikTok Shop is free; fees are only deducted when an order completes."
+        }
+      ],
+      "color": "#111827"
+    },
+    {
+      "slug": "poshmark",
+      "name": "Poshmark",
+      "category": "Marketplace",
+      "tagline": "Social fashion & apparel resale marketplace",
+      "platformPct": 20,
+      "paymentPct": 0,
+      "fixedFee": 0,
+      "listingFee": 0,
+      "paymentFixed": 0,
+      "smallOrderThreshold": 15,
+      "smallOrderFlatFee": 2.95,
+      "intlExtraPct": 0,
+      "fxMarkupPct": 0,
+      "feeSummary": "Flat $2.95 under $15 · 20% flat fee on sales $15+",
+      "hiddenFeeNote": "Poshmark's 20% fee is simple and includes payment processing and prepaid shipping label support, but shipping discounts you offer to buyers come directly out of your payout.",
+      "bestFor": "Apparel, handbags, shoes, and boutique closet resellers",
+      "officialUrl": "https://poshmark.com/what_is_poshmark",
+      "faqs": [
+        {
+          "q": "How does Poshmark's under-$15 fee rule work?",
+          "a": "For any sale under $15 USD, Poshmark takes a flat $2.95 commission. For sales of $15 or more, Poshmark takes a flat 20%."
+        },
+        {
+          "q": "Who pays for shipping on Poshmark?",
+          "a": "Buyers pay the standard shipping fee unless you offer a discounted or free shipping promotion, in which case that subsidy is deducted from your earnings."
+        },
+        {
+          "q": "Are there any listing or withdrawal fees on Poshmark?",
+          "a": "Listing is free and standard bank direct deposit is free, though instant transfers carry a small fee."
+        }
+      ],
+      "color": "#8B1D4A"
+    },
+    {
+      "slug": "depop",
+      "name": "Depop",
+      "category": "Marketplace",
+      "tagline": "Gen-Z vintage, streetwear & secondhand fashion app",
+      "platformPct": 0,
+      "paymentPct": 3.3,
+      "fixedFee": 0.45,
+      "listingFee": 0,
+      "paymentFixed": 0.45,
+      "intlExtraPct": 0,
+      "fxMarkupPct": 2,
+      "feeSummary": "0% selling fee (US/UK) + 3.3% + $0.45 payment processing",
+      "hiddenFeeNote": "Depop removed its 10% selling fee for US and UK sellers, leaving only the 3.3% + $0.45 payment fee. Boosted Listings add an optional 8% fee if an item sells via boost.",
+      "bestFor": "Streetwear, Y2K vintage, and independent fashion resellers",
+      "officialUrl": "https://depophelp.zendesk.com/",
+      "faqs": [
+        {
+          "q": "Does Depop still charge a 10% selling fee?",
+          "a": "No—for US and UK sellers, Depop eliminated the 10% selling fee. You only pay payment processing (3.3% + $0.45) unless you enable Boosted Listings (8%)."
+        },
+        {
+          "q": "Why is Depop margin higher than Poshmark?",
+          "a": "On a $50 item, Depop's payment fee is about $2.10 compared to Poshmark's $10.00 (20%) commission."
+        },
+        {
+          "q": "How much does Depop Boosted Listings cost?",
+          "a": "Boosted Listings charge an extra 8% of the total sale amount when a buyer clicks a boosted tile and purchases."
+        }
+      ],
+      "color": "#FF2300"
+    },
+    {
+      "slug": "mercari",
+      "name": "Mercari",
+      "category": "Marketplace",
+      "tagline": "General secondhand & household resale marketplace",
+      "platformPct": 10,
+      "paymentPct": 0,
+      "fixedFee": 0,
+      "listingFee": 0,
+      "paymentFixed": 0,
+      "intlExtraPct": 0,
+      "fxMarkupPct": 0,
+      "feeSummary": "10% flat selling fee on item price + buyer-paid shipping",
+      "hiddenFeeNote": "Mercari charges a clean 10% seller fee with no separate payment processing percentage. Direct bank deposit is free, while Instant Pay carries a small transfer fee.",
+      "bestFor": "Everyday resale, electronics, toys, home goods, and clothing",
+      "officialUrl": "https://www.mercari.com/us/help_center/article/169/",
+      "faqs": [
+        {
+          "q": "What is Mercari's current seller fee?",
+          "a": "Mercari charges a flat 10% selling fee on completed sales, making it cheaper than eBay (13.6%) and Poshmark (20%)."
+        },
+        {
+          "q": "Are there listing fees on Mercari?",
+          "a": "No. Listing items on Mercari is completely free; you only pay when the item sells."
+        },
+        {
+          "q": "Does Mercari charge a payment processing fee on top of 10%?",
+          "a": "No separate payment processing percentage is charged to sellers on standard orders."
+        }
+      ],
+      "color": "#4D61FC"
+    },
+    {
+      "slug": "stripe",
+      "name": "Stripe",
+      "category": "Payment",
+      "tagline": "Online card processing for SaaS, invoices & web stores",
+      "platformPct": 0,
+      "paymentPct": 2.9,
+      "fixedFee": 0.3,
+      "listingFee": 0,
+      "paymentFixed": 0.3,
+      "intlExtraPct": 1.5,
+      "fxMarkupPct": 1,
+      "feeSummary": "2.9% + $0.30 domestic cards (+1.5% intl, +1% FX)",
+      "hiddenFeeNote": "Stripe charges +1.5% for international cards and +1% if currency conversion is required. Stripe Billing (subscriptions) and Invoicing add 0.4%–0.7% on top of card rates.",
+      "bestFor": "SaaS founders, agencies, consultants, and custom checkout websites",
+      "officialUrl": "https://stripe.com/pricing",
+      "faqs": [
+        {
+          "q": "How much should I charge on Stripe to receive an exact amount?",
+          "a": "Switch our calculator to Reverse Pricing Mode—for example, to net $100.00 after Stripe's 2.9% + $0.30 fee, you need to charge $103.30."
+        },
+        {
+          "q": "Does Stripe refund fees if I refund a customer?",
+          "a": "No. Like most processors, Stripe does not return the original 2.9% + $0.30 processing fee when you issue a refund."
+        },
+        {
+          "q": "What are Stripe's international card fees?",
+          "a": "Payments made with cards issued outside your country incur an extra 1.5%, plus 1% if Stripe converts the currency."
+        }
+      ],
+      "color": "#635BFF"
+    },
+    {
+      "slug": "paypal",
+      "name": "PayPal",
+      "category": "Payment",
+      "tagline": "Global buyer-trusted checkout & freelance invoicing",
+      "platformPct": 0,
+      "paymentPct": 2.99,
+      "fixedFee": 0.49,
+      "listingFee": 0,
+      "paymentFixed": 0.49,
+      "intlExtraPct": 1.5,
+      "fxMarkupPct": 3.5,
+      "feeSummary": "2.99% + $0.49 Goods & Services (3.49% + $0.49 Checkout)",
+      "hiddenFeeNote": "PayPal's biggest hidden cost for cross-border sellers is its currency conversion spread (typically 3%–4% above the mid-market exchange rate) plus a 1.5% international transaction fee.",
+      "bestFor": "Freelancers, international invoices, and checkout conversion boost",
+      "officialUrl": "https://www.paypal.com/us/webapps/mpp/merchant-fees",
+      "faqs": [
+        {
+          "q": "What is the PayPal Goods and Services fee?",
+          "a": "In the US, standard Goods & Services invoicing is 2.99% + $0.49 per transaction. PayPal Checkout buttons are typically 3.49% + $0.49."
+        },
+        {
+          "q": "Why does PayPal cost more for international clients?",
+          "a": "International payments add 1.5% plus a 3%–4% currency conversion spread when converting USD, EUR, GBP, or other currencies."
+        },
+        {
+          "q": "How do I pass the PayPal fee to my client?",
+          "a": "Use Reverse Pricing Mode to calculate the gross invoice amount so your net payout matches your exact quote."
+        }
+      ],
+      "color": "#003087"
+    },
+    {
+      "slug": "square",
+      "name": "Square",
+      "category": "Payment",
+      "tagline": "POS, local retail & online invoice payment processing",
+      "platformPct": 0,
+      "paymentPct": 2.9,
+      "fixedFee": 0.3,
+      "listingFee": 0,
+      "paymentFixed": 0.3,
+      "intlExtraPct": 0,
+      "fxMarkupPct": 0,
+      "feeSummary": "2.9% + $0.30 online (2.6% + $0.10 in-person tap/chip)",
+      "hiddenFeeNote": "Manually keyed-in cards cost 3.5% + $0.15 due to higher fraud risk, whereas in-person tap/chip transactions drop to 2.6% + $0.10.",
+      "bestFor": "Local shops, pop-up markets, service businesses, and Square Online stores",
+      "officialUrl": "https://squareup.com/us/en/payments/our-fees",
+      "faqs": [
+        {
+          "q": "Is Square cheaper in person than online?",
+          "a": "Yes. In-person tap, dip, or swipe payments are 2.6% + $0.10, while online invoices and web checkout are 2.9% + $0.30."
+        },
+        {
+          "q": "Does Square charge a monthly fee?",
+          "a": "Square's standard POS and online invoicing plans have $0 monthly fee—you only pay per-transaction processing."
+        },
+        {
+          "q": "What is Square's keyed-in card fee?",
+          "a": "Manually entered card-not-present transactions cost 3.5% + $0.15."
+        }
+      ],
+      "color": "#1F2937"
+    },
+    {
+      "slug": "upwork",
+      "name": "Upwork",
+      "category": "Freelance",
+      "tagline": "Global freelance marketplace for agencies & contractors",
+      "platformPct": 10,
+      "paymentPct": 0,
+      "fixedFee": 0,
+      "listingFee": 0,
+      "paymentFixed": 0,
+      "intlExtraPct": 0,
+      "fxMarkupPct": 2,
+      "feeSummary": "10% flat freelancer service fee on all contract earnings",
+      "hiddenFeeNote": "Upwork also requires paid Connects to submit proposals on most jobs, and local currency bank withdrawals can include a ~2% FX spread if you don't withdraw in USD.",
+      "bestFor": "Remote developers, designers, copywriters, marketers, and virtual assistants",
+      "officialUrl": "https://support.upwork.com/hc/en-us/articles/211062538-Freelancer-Service-Fees",
+      "faqs": [
+        {
+          "q": "How much does Upwork take from freelancers?",
+          "a": "Upwork charges a flat 10% freelancer service fee on hourly and fixed-price contracts."
+        },
+        {
+          "q": "How much should I quote on Upwork to net $1,000?",
+          "a": "Divide your target net payout by 0.90: to take home $1,000 after the 10% fee, quote $1,111.11."
+        },
+        {
+          "q": "Are Upwork withdrawal fees free?",
+          "a": "Direct deposit to US bank accounts is free; wire transfers and certain international payout methods incur transfer or FX conversion fees."
+        }
+      ],
+      "color": "#14A800"
+    },
+    {
+      "slug": "fiverr",
+      "name": "Fiverr",
+      "category": "Freelance",
+      "tagline": "Productized freelance gigs & creative services marketplace",
+      "platformPct": 20,
+      "paymentPct": 0,
+      "fixedFee": 0,
+      "listingFee": 0,
+      "paymentFixed": 0,
+      "intlExtraPct": 0,
+      "fxMarkupPct": 2.5,
+      "feeSummary": "20% flat commission on gigs, extras & tips",
+      "hiddenFeeNote": "Fiverr takes 20% on every order including custom offers and buyer tips. Funds also have a standard 14-day clearing period (7 days for Top Rated sellers).",
+      "bestFor": "Productized creative gigs: logos, video editing, voiceovers, and quick tasks",
+      "officialUrl": "https://help.fiverr.com/",
+      "faqs": [
+        {
+          "q": "Does Fiverr take 20% of tips too?",
+          "a": "Yes. Fiverr applies its 20% service commission to base gig prices, add-on extras, and client tips."
+        },
+        {
+          "q": "How do I price a Fiverr gig to earn $200 net?",
+          "a": "Because Fiverr takes 20%, divide your desired take-home amount by 0.80—you must price the gig at $250 to net $200."
+        },
+        {
+          "q": "Are there fees to withdraw Fiverr earnings?",
+          "a": "PayPal withdrawals are generally free in USD, while bank transfers (Payoneer) may charge $1–$3 plus currency conversion spreads."
+        }
+      ],
+      "color": "#1DBF73"
+    },
+    {
+      "slug": "gumroad",
+      "name": "Gumroad",
+      "category": "Creator",
+      "tagline": "Digital downloads, ebooks, templates & courses platform",
+      "platformPct": 10,
+      "paymentPct": 2.9,
+      "fixedFee": 0.8,
+      "listingFee": 0,
+      "paymentFixed": 0.3,
+      "intlExtraPct": 0,
+      "fxMarkupPct": 0,
+      "feeSummary": "10% + $0.50 flat + 2.9% + $0.30 payment processing",
+      "hiddenFeeNote": "Gumroad acts as Merchant of Record (handling global VAT/sales tax for you), but sales discovered via Gumroad Discover Marketplace carry a 30% fee.",
+      "bestFor": "Indie creators selling Notion templates, ebooks, brushes, audio packs, and code",
+      "officialUrl": "https://gumroad.com/pricing",
+      "faqs": [
+        {
+          "q": "What is Gumroad's total fee on a direct sale?",
+          "a": "Direct sales incur Gumroad's 10% + $0.50 flat fee plus standard card processing (2.9% + $0.30)—effectively 12.9% + $0.80."
+        },
+        {
+          "q": "Why do creators still use Gumroad over Stripe?",
+          "a": "Gumroad acts as Merchant of Record, meaning it collects and remits EU VAT and US state sales taxes automatically."
+        },
+        {
+          "q": "How much is the Gumroad Discover fee?",
+          "a": "If a buyer finds your product through Gumroad's built-in Discover marketplace, the fee is 30%."
+        }
+      ],
+      "color": "#E040A0"
+    }
+  ]
+}

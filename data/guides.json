@@ -1,0 +1,207 @@
+{
+  "guides": [
+    {
+      "slug": "how-to-price-etsy-products-for-profit",
+      "title": "How to Price Etsy Products for a Real 40% Net Margin (2026)",
+      "description": "Step-by-step pricing formula for Etsy sellers covering the 6.5% transaction fee on shipping, payment processing, $0.20 listing renewals, and Offsite Ads buffers.",
+      "category": "Etsy Pricing",
+      "readTime": "6 min read",
+      "published": "2026-12-28",
+      "image": "/images/sellers-studio.jpg",
+      "ctaPath": "/calculator/etsy-fee-calculator",
+      "ctaLabel": "Open Etsy Fee Calculator",
+      "intro": "Many new Etsy sellers price their handmade or digital products by multiplying material cost by two—only to discover after their first fifty orders that fees, packaging, and shipping quietly ate half their margin. Here is the exact math to protect a true 35% to 45% net profit margin.",
+      "sections": [
+        {
+          "heading": "1. Understand Every Fee Deducted From One Etsy Order",
+          "paragraphs": [
+            "On a standard US Etsy order, three separate charges apply immediately: the $0.20 listing/renewal fee, the 6.5% transaction fee, and Etsy Payments processing (3% + $0.25). Crucially, both percentage fees apply to the total amount the buyer pays—including any shipping you charge.",
+            "On a $49 item with $6 buyer-paid shipping ($55 gross order), total base fees come to $5.68, or roughly 10.3% of the gross order before you even pay for materials or postage."
+          ]
+        },
+        {
+          "heading": "2. Worked Example: $49 Ceramic Mug",
+          "paragraphs": [
+            "Suppose your ceramic mug costs $11 to make and box, and actual USPS postage costs $6.20 while you charge the buyer $6.00 shipping. From the $55.00 gross order, deduct $5.68 in Etsy fees and $17.20 in materials and shipping. That leaves $32.12 net profit—a healthy 58.4% margin.",
+            "Now add a 15% Etsy Ads budget ($8.25) or a 12%–15% Offsite Ads attribution. Your net profit drops to $23.87 (43.4% margin). If your initial price had been $29 instead of $49, that same ad spend could wipe out your profit completely."
+          ]
+        },
+        {
+          "heading": "3. Use Reverse Pricing Before Publishing a Listing",
+          "paragraphs": [
+            "Instead of guessing a price and hoping it works, decide on the dollar profit you need per unit to pay yourself fairly, then work backward using the formula: Required Gross = (Target Profit + Product Cost + Shipping Cost + $0.45) / (1 - 0.095 - Ad%).",
+            "Build a 2%–3% blended Offsite Ads buffer into every item once your shop approaches $10,000 in annual revenue, since mandatory 12% Offsite Ads apply above that threshold."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "when-to-move-from-etsy-to-shopify",
+      "title": "Etsy vs. Shopify Break-Even Point: Exact Order Volume Math",
+      "description": "Calculate the exact monthly revenue where paying $39/month for Shopify Basic saves more money than Etsy's 6.5% marketplace transaction fee.",
+      "category": "Platform Strategy",
+      "readTime": "5 min read",
+      "published": "2026-12-28",
+      "image": "/images/hero-studio.jpg",
+      "ctaPath": "/compare/etsy-vs-shopify",
+      "ctaLabel": "Compare Etsy vs. Shopify Live",
+      "intro": "Etsy charges no monthly subscription, while Shopify Basic costs $39/month (or ~$29/month billed annually). So when does running your own Shopify store actually beat Etsy on total cost? The break-even math is surprisingly clear.",
+      "sections": [
+        {
+          "heading": "1. The Per-Order Fee Gap",
+          "paragraphs": [
+            "With Shopify Payments enabled, Shopify Basic charges 0% platform transaction fee and 2.9% + $0.30 for online cards. Etsy charges 6.5% transaction + 3% + $0.25 + $0.20 listing—roughly 6.6% + $0.15 more on every single order.",
+            "On a $60 average order, Etsy costs $6.15 in base fees whereas Shopify costs $2.04. That is a $4.11 savings per order on Shopify."
+          ]
+        },
+        {
+          "heading": "2. Finding Your Exact Monthly Break-Even",
+          "paragraphs": [
+            "Divide Shopify's $39 monthly plan by the $4.11 per-order savings: you break even at just 10 orders per month ($600/month in revenue). At 100 orders per month ($6,000 revenue), Shopify saves you $372 every month—or $4,464 per year.",
+            "The catch is traffic: Etsy's 6.5% fee buys you access to shoppers actively searching on Etsy. Shopify requires you to bring your own visitors via Instagram, TikTok, email lists, or search."
+          ]
+        },
+        {
+          "heading": "3. The Hybrid Playbook Most Top Sellers Use",
+          "paragraphs": [
+            "Keep Etsy running as a customer-acquisition channel for first-time buyers, and include a branded thank-you card with a repeat-customer coupon for your Shopify store. Every returning customer who buys on Shopify instead of Etsy immediately boosts your net margin by 6.6%."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "amazon-fba-hidden-fees-and-tacos-guide",
+      "title": "Amazon FBA Profit Margins: Referral Fees, Fulfillment & TACoS",
+      "description": "Why many Amazon FBA products look profitable on paper but lose money once Q4 storage, returns, and PPC ad spend (TACoS) are counted.",
+      "category": "Amazon FBA",
+      "readTime": "6 min read",
+      "published": "2026-12-28",
+      "image": "/images/sellers-studio.jpg",
+      "ctaPath": "/calculator/amazon-fba-fee-calculator",
+      "ctaLabel": "Open Amazon FBA Calculator",
+      "intro": "Amazon Prime gives sellers unmatched conversion rates, but its fee stack is the steepest among major marketplaces. Before placing a wholesale or private-label inventory order, model all four layers of FBA cost.",
+      "sections": [
+        {
+          "heading": "1. The Base 15% Referral + Pick-and-Pack Floor",
+          "paragraphs": [
+            "Most categories carry a 15% referral fee (electronics is 8%, apparel can reach 17%). On top of that, a small standard FBA unit starts around $3.22 to pick, pack, and ship to Prime members, scaling quickly if your box crosses a dimensional weight tier.",
+            "Because of this fixed fulfillment floor, items priced under $18 rarely leave enough margin for advertising. A $15 item pays $2.25 referral + $3.22 FBA = $5.47 (36.5% in fees alone)."
+          ]
+        },
+        {
+          "heading": "2. Budgeting Realistic TACoS (Total Ad Spend)",
+          "paragraphs": [
+            "New private-label listings usually require 12% to 18% of total revenue in Amazon Sponsored Products ads to hold page-one rank. Mature brands with organic reviews aim for 8% to 12% TACoS.",
+            "Always test your product at 15% ad spend inside our calculator before committing to inventory. If your net margin falls below 15% after ads, a minor return spike or Q4 storage surcharge can turn the SKU negative."
+          ]
+        },
+        {
+          "heading": "3. Packaging Tweaks That Save $0.80+ Per Unit",
+          "paragraphs": [
+            "Shaving even 0.3 inches off a product box can drop your SKU from Large Standard to Small Standard FBA, instantly adding $0.70 to $1.20 in pure net profit per unit without raising your retail price."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "paypal-international-fx-fees-explained",
+      "title": "How Cross-Border Sellers Lose 3.5% on PayPal FX (And How to Stop It)",
+      "description": "A transparent breakdown of PayPal's international transaction fee and 3%–4% currency conversion spread compared against Stripe and Wise.",
+      "category": "Cross-Border FX",
+      "readTime": "5 min read",
+      "published": "2026-12-28",
+      "image": "/images/global-payouts.jpg",
+      "ctaPath": "/currency/usd-to-eur",
+      "ctaLabel": "Check Live FX Spreads",
+      "intro": "If you invoice overseas clients or sell to buyers in Europe, the UK, Canada, or Australia, payment processing fees are only half the story. Currency conversion spreads quietly cost international sellers thousands of dollars every year.",
+      "sections": [
+        {
+          "heading": "1. The Double-Layer Cross-Border Cost",
+          "paragraphs": [
+            "When a US freelancer or store receives a payment in EUR or GBP via PayPal, two separate charges apply: a 1.5% international transaction surcharge on top of standard processing (2.99% + $0.49), plus a currency conversion spread typically 3% to 4% below the ECB mid-market exchange rate.",
+            "On a $5,000 monthly international payout, a 3.5% FX markup alone costs $175 per month—or $2,100 per year—even before standard processing fees."
+          ]
+        },
+        {
+          "heading": "2. Comparing Wise, Stripe, and PayPal on $1,000",
+          "paragraphs": [
+            "Using live European Central Bank mid-market rates as the baseline, Wise typically converts funds at ~0.55% total fee, Stripe applies roughly a 1.0% currency conversion fee (plus 1.5% international card fee), while PayPal's conversion spread averages ~3.5%.",
+            "Whenever a B2B client is open to local bank transfer (ACH, SEPA, Faster Payments) into a multi-currency account, switching away from PayPal FX can recover 3% to 6% in pure net income."
+          ]
+        },
+        {
+          "heading": "3. Pricing Multi-Currency Invoices Safely",
+          "paragraphs": [
+            "If your buyer insists on paying via PayPal in their local currency, enable the International Buyer toggle in FeeMarginHub and use Reverse Price Finder so your quoted invoice absorbs the FX spread automatically."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tiktok-shop-profit-margin-and-affiliate-math",
+      "title": "TikTok Shop Pricing Guide: Factoring 6% Fees + Creator Commissions",
+      "description": "How to price viral products on TikTok Shop so 10%–20% creator affiliate payouts and free-shipping thresholds don't erase your profit.",
+      "category": "TikTok Shop",
+      "readTime": "5 min read",
+      "published": "2026-12-28",
+      "image": "/images/hero-studio.jpg",
+      "ctaPath": "/calculator/tiktok-shop-fee-calculator",
+      "ctaLabel": "Open TikTok Shop Calculator",
+      "intro": "TikTok Shop's 6% standard referral fee looks dramatically cheaper than Amazon's 15% or eBay's 13.6%—until you add creator affiliate commissions. Here is how successful TikTok Shop brands structure their unit economics.",
+      "sections": [
+        {
+          "heading": "1. Base Referral Fee vs. True Acquisition Cost",
+          "paragraphs": [
+            "Unlike traditional search marketplaces, TikTok Shop relies heavily on affiliate creators filming short-form product demos. Most competitive categories require offering a 10% to 20% creator commission to attract high-converting affiliates.",
+            "That means your true blended fee on an affiliate-driven sale is 6% platform referral + 15% creator commission = 21% of the sale price."
+          ]
+        },
+        {
+          "heading": "2. Bundle to Protect Shipping Margins",
+          "paragraphs": [
+            "Single $18 impulse items struggle once you pay $5.50 shipping plus 21% combined fees. Top sellers create 2-pack or 3-pack bundles at $38–$49 so shipping stays nearly flat while gross profit dollars more than double."
+          ]
+        },
+        {
+          "heading": "3. Model Both Organic and Affiliate Orders",
+          "paragraphs": [
+            "In FeeMarginHub, slide the Ads / Affiliate Commission bar to 15% to verify your worst-case creator order still clears at least 20% net profit. Any direct organic or live-stream orders then become pure bonus margin."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "freelance-pricing-upwork-fiverr-stripe",
+      "title": "Freelancer Rate Guide: Reverse-Pricing Upwork, Fiverr & Stripe",
+      "description": "Stop undercharging on freelance platforms. Learn the exact multipliers to cover Upwork's 10%, Fiverr's 20%, and Stripe's 2.9% + $0.30 invoice fees.",
+      "category": "Freelancing",
+      "readTime": "4 min read",
+      "published": "2026-12-28",
+      "image": "/images/global-payouts.jpg",
+      "ctaPath": "/compare/upwork-vs-fiverr",
+      "ctaLabel": "Compare Upwork vs. Fiverr",
+      "intro": "Freelancers often quote the exact take-home rate they want—like $500 for a landing page—and forget that platform commissions take a huge bite out of their hourly income. Using simple reverse-pricing multipliers keeps your net rate intact.",
+      "sections": [
+        {
+          "heading": "1. The Exact Multipliers for $500 Net Take-Home",
+          "paragraphs": [
+            "On Fiverr (20% flat commission), divide your target net pay by 0.80: you must price the gig at $625.00 to take home $500.00. On Upwork (10% flat fee), divide by 0.90: quote $555.56 to net $500.00.",
+            "On a direct Stripe domestic invoice (2.9% + $0.30), charging $515.24 leaves you with $500.00 net—saving $109.76 on a single project compared to Fiverr."
+          ]
+        },
+        {
+          "heading": "2. Don't Forget Tips, Extras, and Proposal Connects",
+          "paragraphs": [
+            "Fiverr applies its 20% fee to gig extras and buyer tips as well. On Upwork, factor in the cost of paid Connects when calculating your effective client acquisition cost on smaller contracts."
+          ]
+        },
+        {
+          "heading": "3. When Marketplaces Are Still Worth the Commission",
+          "paragraphs": [
+            "A 10%–20% platform fee is completely rational when it replaces hours of cold outreach and provides built-in escrow protection. Just make sure your quoted rate is reverse-priced from your desired net income rather than absorbing the fee yourself."
+          ]
+        }
+      ]
+    }
+  ]
+}

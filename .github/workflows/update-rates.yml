@@ -1,0 +1,37 @@
+name: Daily ECB FX Rate Sync
+
+on:
+  schedule:
+    # Runs weekdays at 16:30 UTC (shortly after ECB publishes daily reference rates)
+    - cron: '30 16 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-fx:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync latest ECB exchange rates
+        run: node scripts/update-rates.mjs
+
+      - name: Commit & push if rates changed
+        run: |
+          if git diff --quiet data/rates.json; then
+            echo "No FX rate changes to commit."
+            exit 0
+          fi
+          git config user.name "feemarginhub-bot"
+          git config user.email "bot@feemarginhub.com"
+          git add data/rates.json data/changelog.json
+          git commit -m "chore(fx): auto-sync ECB exchange rates"
+          git push

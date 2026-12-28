@@ -1,0 +1,15 @@
+{
+  "name": "feemarginhub-fee-calculator",
+  "version": "1.0.0",
+  "description": "E-commerce & freelance platform fee calculator, reverse profit pricing tool, and live cross-border FX payout comparator.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "update-rates": "node scripts/update-rates.mjs",
+    "update-rates:dry": "node scripts/update-rates.mjs --dry-run"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

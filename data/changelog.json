@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-28",
+      "type": "fx",
+      "title": "ECB Mid-Market Exchange Rates Synced",
+      "summary": "Updated 23 global seller payout currencies (USD/EUR 0.9350, USD/GBP 0.7828, USD/CAD 1.4364, USD/AUD 1.5345) from European Central Bank reference data."
+    },
+    {
+      "date": "2026-12-28",
+      "type": "verified",
+      "title": "All 14 Platform Fee Schedules Verified",
+      "summary": "Confirmed current standard fee tiers for Etsy, Shopify Basic, Amazon FBA, eBay, TikTok Shop, Poshmark, Depop, Mercari, Stripe, PayPal, Square, Upwork, Fiverr, and Gumroad."
+    },
+    {
+      "date": "2026-12-01",
+      "type": "policy",
+      "title": "Depop US & UK 0% Selling Fee Reflected",
+      "summary": "Depop seller calculator reflects 0% marketplace selling commission with 3.3% + $0.45 payment processing."
+    },
+    {
+      "date": "2026-11-15",
+      "type": "policy",
+      "title": "TikTok Shop 6% Standard Referral Fee Active",
+      "summary": "Standard US TikTok Shop referral rate set at 6% across most categories with creator affiliate commission buffer support."
+    }
+  ]
+}
