@@ -3,6 +3,12 @@
     {
       "date": "2026-12-28",
       "type": "fx",
+      "title": "ECB Exchange Rates Synced (2026-12-28)",
+      "summary": "Updated 23 seller payout currencies (USD/EUR 0.9366, USD/GBP 0.7824, USD/CAD 1.4350, USD/AUD 1.5383) for ECB date 2026-12-28."
+    },
+    {
+      "date": "2026-12-28",
+      "type": "fx",
       "title": "ECB Mid-Market Exchange Rates Synced",
       "summary": "Updated 23 global seller payout currencies (USD/EUR 0.9350, USD/GBP 0.7828, USD/CAD 1.4364, USD/AUD 1.5345) from European Central Bank reference data."
     },
